@@ -9,7 +9,7 @@
 
      The calculation using PriorityQueue to find the lowest weight neighbor.
 
-     Then turn the graph over and run it again from the end to the beginning to find the listץ
+     Then turn the graph over and run it again from the end to the beginning to find the list
 
      Returns the shortest path list consider edge's weight.
 
