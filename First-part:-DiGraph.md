@@ -10,4 +10,4 @@
 
 ### Main data structure
 
-**HashMap<Integer, HashMap<Integer, edge_data>>** - For each node their is a HashMap which represents a collection of all its neighbors and a collection of edges between them.
+Dictionary{} - For each node their is a Dictionary which represents a collection of all his neighbors and a collection of edges between them.
