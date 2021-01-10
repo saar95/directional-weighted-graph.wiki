@@ -18,6 +18,7 @@ In this project, we used Dictionary,PraiorityQueue,List and Tuple.
 **-The first part:** Represents a positive directional weighted graph.
 
 https://commons.wikimedia.org/wiki/File:Dijkstra_Animation.gif#/media/File:Dijkstra_Animation.gif
+![Alt Text](https://commons.wikimedia.org/wiki/File:Dijkstra_Animation.gif#/media/File:Dijkstra_Animation.gif)
 
 * DiGraph:
 
