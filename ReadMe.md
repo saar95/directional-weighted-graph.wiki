@@ -30,7 +30,7 @@ In this project, we used Dictionary,PraiorityQueue,List and Tuple.
 The results show the running times and the differences between them.
 
 
-## How to play
+## Classes
 
 ### There are 2 options for running our game:
 
