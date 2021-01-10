@@ -23,7 +23,7 @@ In this project, we used Dictionary,PraiorityQueue,List and Tuple.
 
 **-The second part:** Represents a Directed (positive) Weighted Graph Theory Algorithms.
 
-* GrapgAlgo:
+* GraphAlgo:
 
 **-The third part:** In this section you can see the results of the comparisons between Python, Java (our cod for Ex2) and NetworkX.
 
