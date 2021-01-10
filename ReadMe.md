@@ -19,7 +19,7 @@ In this project, we used Dictionary,PraiorityQueue,List and Tuple.
 
 * DiGraph:
 
-* Node_data: Represents a Node and his attributes-key,tag,weight,info,map.
+* Node_data: 
 
 **-The second part:** Represents a Directed (positive) Weighted Graph Theory Algorithms.
 
@@ -32,9 +32,8 @@ The results show the running times and the differences between them.
 
 ## Classes
 
-### Node_data:
+### Node_data: Represents a Node and his attributes-key,tag,weight,info,map.
 
+### DiGraph:Represents a positive directional weighted graph.
 
-### DiGrapg:
-
-### GraphAlgo:
+### GraphAlgo: Represents a Directed (positive) Weighted Graph Theory Algorithms.
