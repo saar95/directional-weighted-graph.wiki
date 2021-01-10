@@ -35,5 +35,23 @@ The results show the running times and the differences between them.
 ### Node_data: Represents a Node and his attributes-key,tag,weight,info,map.
 
 ### DiGraph:Represents a positive directional weighted graph.
+1. v_size
+2. e_size
+3. get_all_v
+4. all_in_edges_of_node
+5. all_out_edges_of_node
+6. get_mc
+7. add_edge
+8. add_node
+9. remove_node
+10. remove_edge
 
 ### GraphAlgo: Represents a Directed (positive) Weighted Graph Theory Algorithms.
+1. get_graph
+2. load_from_json 
+3. save_to_json
+4. shortest_path
+5. connected_component
+6. connected_components
+7. plot_graph
+
