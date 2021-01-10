@@ -2,27 +2,11 @@
 
 ### Methods
 
-* **get_all_v**- This method starts at the first node in the graph, changes his tag to 0 than move all over his neighbors
-     and changes their tags to 0 and so on till the last node in the graph.
+* **get_all_v**- Return a dictionary of all the nodes in the Graph.
 
-     Checking all the nodes tag in the graph If one of them !=0 return false.
+* **all_out_edges_of_node**- Return a dictionary of all the nodes connected from node_id by going over all the neighbors of the same node using his map which represents his neighbors
 
-     Then the method resets all the nodes tag and turns all the edges in the graph using redirect function.
-
-     And run again from the same node, changing all his neighbors tag to 0 and so on.
-
-     The method Checks all the nodes tag in the graph, if one of them !=0 return false else return true.
-
-* **all_out_edges_of_node**- This method run over all the nodes connected between from src to dest (-->) and all their neighbors
-     and changing the tags of the nodes according to this calculation:
-
-     my tag = my neighbor's smallest tag+the edge between me and my neighbor.
-
-     The calculation using PriorityQueue to find the lowest weight neighbor.
-
-     Returns the shortest path consider edge's weight.
-
-* **all_in_edges_of_node**-
+* **all_in_edges_of_node**- Return a dictionary of all the nodes connected to (into) node_id by going through all the nodes in the graph and checking if the specific node is connected to them by checking if the specific node contains in their map which representing their list of neighbors.
 
 ### Main data structure
 
