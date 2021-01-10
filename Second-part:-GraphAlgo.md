@@ -24,6 +24,6 @@
 
 * **connected_components**- Call a function for each nod in the graph, and return a list of lists that each list represents a different binding element.
 
-### Main data structure
+### Dijkstra
 
-**Dictionary{}** - For each node their is a Dictionary which represents a collection of all his neighbors and a collection of edges between them.
+Dijkstra - this method implements the Dijkstra algorithm . in this method we will mark all the nodes as unvisited (empty info = unvisited , info = "") and we will mark the weight of every node as infinity (Tag = Integer.MAX_VALUE) we will create a PriorityQueue that will be give Priority base on the smallest weight During the algorithm for every node we will saved 2 things his weight form the src node - this will be store in the Tag and from who he gets that weight - this will be store in the info (the key of the node) and when we first visit in some node (means his info is empty) we add him to the PriorityQueue . the algorithm ends when the PriorityQueue is empty . In the end of the algorithm each node will hold 2 things 1.the smallest weight from src node - will be store in the Tag. 2.from who he gets this weight - will be store in the Info. if the Info contains a number (the key from who he gets his weight its means he already have been visited).
