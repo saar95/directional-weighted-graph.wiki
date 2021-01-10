@@ -32,11 +32,9 @@ The results show the running times and the differences between them.
 
 ## Classes
 
-### There are 2 options for running our game:
+### Node_data:
 
-**1.** Use the command prompt and write the command line "java -jar Ex2.jar ID LEVEL" and
-enter your ID and the number of level (need to press space between them).
 
-**2.** Use the command promp and write the command line "java -jar Ex2.jar" .
-You will be request to enter your ID and the number of level you want to play
-and then press the button "start".
+### DiGrapg:
+
+### GraphAlgo:
