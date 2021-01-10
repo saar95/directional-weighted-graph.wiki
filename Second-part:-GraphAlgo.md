@@ -9,21 +9,21 @@
 
      The calculation using PriorityQueue to find the lowest weight neighbor.
 
-     Returns the shortest path consider edge's weight.
+     Then turn the graph over and run it again from the end to the beginning to find the listץ
+
+     Returns the shortest path list consider edge's weight.
 
 * **connected_component**- This method starts at the first node in the graph, changes his tag to 0 than move all over his neighbors
-     and changes their tags to 0 and so on till the last node in the graph.
-
-     Checking all the nodes tag in the graph If one of them !=0 return false.
+     and changes their tags to 0 and so on till the last node in the graph and add them to a list.
 
      Then the method resets all the nodes tag and turns all the edges in the graph using redirect function.
 
-     And run again from the same node, changing all his neighbors tag to 0 and so on.
+     And run again from the same node, changing all his neighbors tag to 0 and so on and add them to another list.
 
-     The method Checks all the nodes tag in the graph, if one of them !=0 return false else return true.
+     Finally we loop through the lists, the binding component will consist of the nodes in both lists.
 
-* **connected_components**-
+* **connected_components**- Call a function for each nod in the graph, and return a list of lists that each list represents a different binding element.
 
 ### Main data structure
 
-**HashMap<Integer, HashMap<Integer, edge_data>>** - For each node their is a HashMap which represents a collection of all its neighbors and a collection of edges between them.
+**Dictionary{}** - For each node their is a Dictionary which represents a collection of all his neighbors and a collection of edges between them.
