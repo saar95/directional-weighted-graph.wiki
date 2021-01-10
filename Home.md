@@ -1,5 +1,5 @@
 # Ex3
-The third assignment in OPP course.                                                             ![image](https://user-images.githubusercontent.com/63556870/104126874-b5b1d700-5367-11eb-9702-91638351dcb7.png)
+The third assignment in OPP course.                                                                                      ![image](https://user-images.githubusercontent.com/63556870/104126874-b5b1d700-5367-11eb-9702-91638351dcb7.png)
 
 **Names: Saar Barel & Almog Reuveny.**
 
