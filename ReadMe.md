@@ -8,7 +8,7 @@ The third assignment in OPP course
 
 image
 
-In this assignment, we built a directional weighted graph by data structures.
+In this assignment, we built a directional weighted graph in Python.
 
 In this project, we used Dictionary,PraiorityQueue,List and Tuple.
 
