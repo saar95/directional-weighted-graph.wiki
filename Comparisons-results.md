@@ -7,4 +7,4 @@ The functions for which we perform the comparison are for given different scenar
 * connected_components 
 
 
-![image](https://user-images.githubusercontent.com/20986238/104178751-85c00d80-5413-11eb-9a47-493eb8bd2c5e.png)
+![image](https://user-images.githubusercontent.com/20986238/104179160-15fe5280-5414-11eb-8dfd-30bb5550c106.png)
